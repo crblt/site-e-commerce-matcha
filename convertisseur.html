@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Convertisseur € / Francs - Matcha Blossom</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner container">
+    <h1>🌸 Matcha Blossom 🍵</h1>
+    <p class="subtitle">Convertisseur Euros / Francs (TP8 DOM)</p>
+  </div>
+</header>
+
+<main class="container">
+  <div class="form-container" style="max-width: 700px;">
+    <h2>Convertisseur € ↔ FRF</h2>
+
+    <p>Saisissez une valeur :</p>
+    <input type="text" id="valeurInput" class="form-control" placeholder="Ex: 10">
+
+    <div style="display:flex; gap:12px; margin-top:18px; flex-wrap:wrap;">
+      <button class="btn" type="button" onclick="eurosToFrancs()">Convertir en francs</button>
+      <button class="btn btn-outline" type="button" onclick="francsToEuros()">Convertir en euros</button>
+    </div>
+
+    <p id="resultat" style="margin-top:18px; padding:12px; border-left:4px solid var(--green-soft); background:#fff; border-radius:8px;"></p>
+
+    <p style="margin-top:20px;">
+      <a href="index.php">← Retour à l'accueil</a>
+    </p>
+  </div>
+</main>
+
+<script src="convertir.js"></script>
+</body>
+</html>

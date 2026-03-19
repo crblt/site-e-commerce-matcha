@@ -1,0 +1,13 @@
+# Fichiers sensibles
+bd.php
+stripe.php
+
+# Dépendances (trop lourdes pour GitHub)
+vendor/
+
+# Fichiers Mac
+.DS_Store
+**/.DS_Store
+
+# Fichiers de config locaux
+*.env
